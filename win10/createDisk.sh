@@ -1,3 +1,3 @@
 #!/bin/bash
 
-qemu-img create -f raw ~/virtualMachines/win10/windows10_file $1
+qemu-img create -f raw ~/virtual-machines/win10/windows10_file $1
